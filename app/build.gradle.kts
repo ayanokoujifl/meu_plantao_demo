@@ -39,6 +39,8 @@ android {
 }
 
 dependencies {
+    implementation(project(":core"))
+    implementation(project(":feature"))
 
     implementation("androidx.core:core-ktx:1.17.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.9.4")
