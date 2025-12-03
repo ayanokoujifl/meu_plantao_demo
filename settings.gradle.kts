@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "MinhaEscalaDemonstration"
 include(":app")
- 
+include(":core")
+include(":feature")
